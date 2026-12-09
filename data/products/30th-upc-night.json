@@ -1,5 +1,19 @@
 {
   "offers": {
+    "9933435d54ad62f2": {
+      "canonical_product_id": "30th-upc-night",
+      "content_hash": "1fac6822ab544839",
+      "currency": "EUR",
+      "first_seen": "2026-12-09T23:00:48.747535+00:00",
+      "in_stock": true,
+      "is_preorder": false,
+      "last_seen": "2026-12-09T23:00:48.747535+00:00",
+      "price": 400.0,
+      "product_key": "9933435d54ad62f2",
+      "seller": null,
+      "site_id": "vinticards",
+      "url": "https://vinticards.com/product/pokemon-tcg-30th-celebration-ultra-premium-collection-night-umbreon/"
+    },
     "c148e6c9ede9f3c4": {
       "canonical_product_id": "30th-upc-night",
       "content_hash": "8030bbbb08a7f741",
