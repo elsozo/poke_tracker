@@ -14,6 +14,20 @@
       "site_id": "bcdjeux",
       "url": "https://www.bcd-jeux.fr/pokemon-tcg/34363-pokemon-me25-heros-transcendants-booster-a-l-unite.html"
     },
+    "4a6ac4cde4373ccf": {
+      "canonical_product_id": "heros-transcendants-booster",
+      "content_hash": "e3d52106a9a9babc",
+      "currency": "EUR",
+      "first_seen": "2026-12-12T00:06:35.647817+00:00",
+      "in_stock": true,
+      "is_preorder": false,
+      "last_seen": "2026-12-12T00:06:35.647817+00:00",
+      "price": 13.5,
+      "product_key": "4a6ac4cde4373ccf",
+      "seller": null,
+      "site_id": "relictcg",
+      "url": "https://www.relictcg.com/products/booster-pokemon-mega-evolution-me2-5-heros-transcendants-fr"
+    },
     "95acff1dea097e9c": {
       "canonical_product_id": "heros-transcendants-booster",
       "content_hash": "8ea44c43e428d198",
